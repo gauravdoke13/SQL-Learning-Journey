@@ -1,0 +1,14 @@
+# macOS system files
+.DS_Store
+
+# Local SQLite databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# SQLTools session files
+*.session.sql
+
+# Local VS Code settings
+.vscode/

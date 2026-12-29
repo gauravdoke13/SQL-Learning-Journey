@@ -40,3 +40,44 @@ SELECT RobotID,
     RobotName
 FROM Robots
 WHERE RobotName like '_l%';
+SELECT RobotID,
+    RobotName,
+    Temperature
+FROM Robots
+WHERE Temperature <= 80;
+--201 202 2 04 206
+SELECT *
+FROM Robots
+WHERE RobotName like '%X';
+--202 204 
+SELECT RobotID,
+    RobotName
+FROM Robots
+WHERE RobotName like 'Robo__%';
+-- 206 203
+SELECT *
+FROM Robots;
+SELECT RobotID,
+    RobotName,
+    Efficiency
+FROM Robots
+WHERE Temperature > 70
+    AND Efficiency < 90;
+SELECT *
+FROM Robots
+WHERE Temperature >= 85
+    OR Efficiency >= 95;
+SELECT RobotID,
+    RobotName
+FROM Robots
+WHERE NOT (
+        Temperature > 80
+        OR Efficiency < 90
+    );
+SELECT *
+FROM Robots
+WHERE (
+        Temperature > 70
+        OR Efficiency >= 95
+    )
+    AND NOT RobotName = 'Delta';
